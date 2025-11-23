@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menú Principal</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f0f0f0;
+        }
+        .contenedor {
+            display: flex;
+            gap: 20px;
+        }
+        .boton {
+            width: 200px;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        /* Colores similares a los del ejemplo  */
+        .ejercicio1 {
+            background-color: #A020F0;
+        }
+        .ejercicio2 {
+            background-color: #8BC34A;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <a href="{{ url_for('ejercicio1_page') }}" class="boton ejercicio1">Ejercicio 1</a>
+        <a href="{{ url_for('ejercicio2_page') }}" class="boton ejercicio2">Ejercicio 2</a>
+    </div>
+</body>
+</html>
